@@ -1,11 +1,11 @@
 # Daily scary Shorts: how to make and publish them
 
-Output: two original horror Shorts a day, in ENGLISH, on YouTube only, through Metricool brand `9217917` (razyvideo, Europe/Rome).
+Output: two original horror Shorts a day, in ENGLISH, on YouTube AND TikTok (@razyvideo), through Metricool brand `9217917` (Europe/Rome).
 Slots: 10:00 and 16:00 Rome time. The owner approved automatic public posting. The owner speaks Italian: write any message to them in Italian.
 
 ## Steps
 1. `bash kit/setup.sh` (fonts, voice, speech check; about a minute).
-2. Metricool `getScheduledPosts` for today, 00:00-23:59, brand 9217917. A slot is taken if a YouTube post sits within 30 minutes of it. Fill only free slots that are still at least 15 minutes away. Never post twice in a slot, never touch posts you did not make.
+2. Metricool `getScheduledPosts` for today, 00:00-23:59, brand 9217917. A slot is taken if a YouTube or TikTok post sits within 30 minutes of it. Fill only free slots that are still at least 15 minutes away. Never post twice in a slot, never touch posts you did not make.
 3. Read `stories/LOG.md` (every story so far) and look at one earlier `stories/*/story.py` + `sound.py` for how the kit is used. For each free slot, write a new story.
 4. Create `stories/<slug>/` with `script.json`, `story.py`, `sound.py`. Preview first, from a scratch copy: `PYTHONPATH=<repo>/kit python3 story.py still s.jpg 1@2 2@2 ...` (scene@seconds) and LOOK at the picture. Fix, then build.
 5. `bash kit/build.sh stories/<slug>` -> `/tmp/shorts/<slug>/<slug>.mp4` + `qa.png`. Look at qa.png. Read the timing, voice level and WROTE/HEARD lines.
@@ -14,7 +14,7 @@ Slots: 10:00 and 16:00 Rome time. The owner approved automatic public posting. T
 8. Add a line to `stories/LOG.md`, commit the story folder and the log to `main`, push. (Videos and wavs are git-ignored; only the `media` branch holds videos.)
 
 ## Post
-providers `[{"network":"youtube"}]` only. `autoPublish` true, `draft` false. `youtubeData`: type `short`, privacy `public`, category `ENTERTAINMENT`, madeForKids false, isAiGeneratedContent true, 5-8 tags.
+One post for both: providers `[{"network":"youtube"},{"network":"tiktok"}]`. `autoPublish` true, `draft` false. `youtubeData`: type `short`, privacy `public`, category `ENTERTAINMENT`, madeForKids false, isAiGeneratedContent true, 5-8 tags. `tiktokData`: privacyOption `PUBLIC_TO_EVERYONE`, title = same title, isAigc true, autoAddMusic false, commercial content flags false.
 Title: under 70 characters, a curiosity hook that does not give away the twist, true to the video, no ALL CAPS.
 Text (description): one or two sentences plus 3-4 hashtags such as #scarystories #horror #shorts.
 
