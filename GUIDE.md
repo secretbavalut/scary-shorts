@@ -1,0 +1,39 @@
+# Daily scary Shorts: how to make and publish them
+
+Output: two original horror Shorts a day, in ENGLISH, on YouTube only, through Metricool brand `9217917` (razyvideo, Europe/Rome).
+Slots: 10:00 and 16:00 Rome time. The owner approved automatic public posting. The owner speaks Italian: write any message to them in Italian.
+
+## Steps
+1. `bash kit/setup.sh` (fonts, voice, speech check; about a minute).
+2. Metricool `getScheduledPosts` for today, 00:00-23:59, brand 9217917. A slot is taken if a YouTube post sits within 30 minutes of it. Fill only free slots that are still at least 15 minutes away. Never post twice in a slot, never touch posts you did not make.
+3. Read `stories/LOG.md` (every story so far) and look at one earlier `stories/*/story.py` + `sound.py` for how the kit is used. For each free slot, write a new story.
+4. Create `stories/<slug>/` with `script.json`, `story.py`, `sound.py`. Preview first, from a scratch copy: `PYTHONPATH=<repo>/kit python3 story.py still s.jpg 1@2 2@2 ...` (scene@seconds) and LOOK at the picture. Fix, then build.
+5. `bash kit/build.sh stories/<slug>` -> `/tmp/shorts/<slug>/<slug>.mp4` + `qa.png`. Look at qa.png. Read the timing, voice level and WROTE/HEARD lines.
+6. `bash kit/host.sh /tmp/shorts/<slug>/<slug>.mp4 YYYY-MM-DD-HH-<slug>.mp4` prints a public link.
+7. Metricool `createScheduledPost` as below. Its answer must show `media` on static.metricool.com and status PENDING.
+8. Add a line to `stories/LOG.md`, commit the story folder and the log to `main`, push. (Videos and wavs are git-ignored; only the `media` branch holds videos.)
+
+## Post
+providers `[{"network":"youtube"}]` only. `autoPublish` true, `draft` false. `youtubeData`: type `short`, privacy `public`, category `ENTERTAINMENT`, madeForKids false, isAiGeneratedContent true, 5-8 tags.
+Title: under 70 characters, a curiosity hook that does not give away the twist, true to the video, no ALL CAPS.
+Text (description): one or two sentences plus 3-4 hashtags such as #scarystories #horror #shorts.
+
+## Story rules
+- 30-58 seconds, 45-110 spoken words, first person or close third, plain spoken English. Sentence 1 is already strange. The last line is the twist, and it re-reads the opening.
+- Fully original. No retold creepypasta, films, books, known characters, real people or real crimes. Never present it as a true event.
+- Dread, not gore. No suicide or self-harm, no sexual content, no harm to children, no hate, no instructions for anything dangerous.
+- Must differ from EVERY story in the log in premise, place, twist type and main image. The two videos of one day must differ from each other too. YouTube penalises near-identical mass-produced videos, so also change the palette (each story gets its own two or three colours), the shots, the caption placement and the sound palette. Do not re-dress an earlier story.py: draw new places and objects. Vary the narrator across stories: bm_george, bm_lewis, am_michael, am_fenrir, bf_emma, af_heart.
+
+## Picture rules
+- 1080x1920, 30 fps, 7-12 scenes of 2.5-5.5 s. Something moves in every shot. Frame 0 already shows the hook image and readable text.
+- `horror.py` gives Canvas, rect/vgrad/glow/text, limb/hand/torso people, Rain, Caption, camera, bloom, finish, encode, and Mix for sound. story.py must define `SC` and the same `__main__` block as the first story.
+- Captions show the spoken words, timed with them (start = line start in the scene, step = line length / word count). Place on dark, quiet areas, between y=230 and y=1450, clear of faces and hands (YouTube covers the bottom and the right edge).
+- Check: text readable over its background, nothing cut at the edges, hands and faces look right at full size, the scare image is creepy and not cartoonish, scenes bright enough for a phone.
+
+## Sound rules
+- Voice lines must not overlap; leave 0.4 s or more between scenes' lines. `cut` = the moment everything goes silent, 0.5 s before the end.
+- Voice 10-15 dB over the music. Low drones are inaudible on phones: carry the mood with mid-range sounds. Put the biggest hit on the twist.
+- Every line must come back right in HEARD (numbers written as digits are fine). Reword a line that does not.
+
+## If something fails
+Do not publish a video that failed a check. Fix it; if it cannot be fixed in time, leave that slot empty and tell the owner which one and why. Keep going with the other slot.
