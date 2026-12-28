@@ -19,7 +19,7 @@ Title: under 70 characters, a curiosity hook that does not give away the twist, 
 Text (description): one or two sentences plus 3-4 hashtags such as #scarystories #horror #shorts.
 
 ## Story rules
-- 40-58 seconds, 120-165 spoken words, first person or close third, plain spoken English. Sentence 1 is already strange. The last line is the twist, and it re-reads the opening.
+- 45-65 seconds, 120-155 spoken words, first person or close third, plain spoken English. Sentence 1 is already strange. The last line is the twist, and it re-reads the opening.
 - Fully original. No retold creepypasta, films, books, known characters, real people or real crimes. Never present it as a true event.
 - Dread, not gore. No suicide or self-harm, no sexual content, no harm to children, no hate, no instructions for anything dangerous.
 - Must differ from EVERY story in the log in premise, place, twist type and main image. The two videos of one day must differ from each other too. YouTube penalises near-identical mass-produced videos, so also change the palette (each story gets its own two or three colours), the shots, the caption placement and the sound palette. Do not re-dress an earlier story.py: draw new places and objects. Vary the narrator across stories: bm_george, bm_lewis, am_michael, am_fenrir, bf_emma, af_heart (INK style: the male ones).
@@ -30,15 +30,16 @@ Files: `script.json` (`voice, speed .95, gap .10, shots:[{id,text}]`), `story.py
 Preview: copy the folder to scratch, `python3 kit/narrate.py`, then `PYTHONPATH=<repo>/kit python3 story.py still s.jpg id id ...`. Build: `bash kit/build_ink.sh stories/<slug>` (about 3-4 minutes), in place of `build.sh`.
 
 Measured on the reference (64 s) and what to match:
-- Cuts: hard cuts only, no fades. 24-28 shots a minute, average 2.4 s, range 0.6-4.5 s; a new picture for every phrase, and the cut lands 2 frames before its first word. So 18-26 different drawings for 45-60 s. Lists get rapid cuts (0.6-1.2 s each).
+- Cuts: hard cuts only, no fades. 24-28 pictures a minute (shots + punches), average 2.4 s, range 0.6-4.5 s; a new picture for every phrase, and the cut lands 2 frames before its first word. So 18-26 different drawings for 45-60 s. Lists get rapid cuts (0.6-1.2 s each).
 - Picture: comic plate. Thick wobbly black outline, flat muted colour, one hard shadow, pen hatching, cloth patterns, cracks and leaves on the ground. No film grain, no painterly blur. Navy night, dark green, mustard, dull red; one warm yellow light (lamp, window) in nearly every shot. Dark: mean brightness 40-48 of 255. Slight red/blue fringe at the edges, vignette.
 - Framing: busy backgrounds (trees, wires, houses, boards, posters), a dark trunk or shoulder in front for depth, figures full length or waist up, then one or two giant faces. Big round white eyes with tiny pupils, too many teeth.
 - Movement: the drawing itself stays still. The camera never does: hand-held drift plus slow push-in or sideways slide (1-6 % zoom a second), layers moving at different speeds. Strongest push-in on the face shots.
 - Words: ONE word at a time, heavy white italic capitals, black edge, always the same spot in the middle third (we use y=1240 so it does not cover faces; per shot `word_y`).
-- Voice: calm low male documentary tone, 155-185 words a minute, no pauses beyond 0.1-0.4 s. 120-165 words in all.
+- Voice: the owner wants SUSPENSE in the voice (faster and flatter was rejected). Default voice: blend `{"am_michael":.6,"bm_lewis":.4}`, `pitch` .95, `speed` about .92, 140-155 words a minute in all, 130-155 words, video 52-65 s. Act every line in script.json: plain facts .97-1.03; creepy lines .80-.90 with `hush` .3-.6 (closer, quieter); a pause of .3-.6 s inside the line right before the word that chills (`"And a coat, [.5] sitting up by itself."`); `gap` .3-.5 before a new beat, .5-.7 before and after the biggest reveal; last line slowest. At most one marked pause in most lines, or it sounds broken. Put commas where the voice should hang.
+- Keep the picture cutting while the voice slows: `punch` (word index + `Shot(punch=(zoom,x,y))`) jumps closer on the chilling word in every line over 4 s; `cut_at` makes a picture land on a later word (the mirror shot lands on "he", after "And then...").
 - Sound: one held uneasy chord at 200-500 Hz from first to last frame, almost mono, 9-13 dB under the voice. No melody, no jump-scare hits, at most one story sound (a bell, a knock). Total loudness steady (LRA under 4), -14 LUFS.
 - Story: opens with a flat, strange claim; escalates with witnesses, authorities who dismiss it, evidence (camera, note, file); last shot is the biggest and closest, ends dead on a half-second tape glitch.
-- Vary within the style: new place, creature, props, one accent colour and chord per story, and the narrator (am_michael, am_fenrir, bm_george, bm_lewis). Do not reuse the bus, the driver or the man in the hat.
+- Vary within the style: new place, creature, props, one accent colour and chord per story, and slightly the narrator blend (am_michael, am_onyx, am_fenrir, bm_lewis; always deep, always acted). Do not reuse the bus, the driver or the man in the hat.
 Keep our own rules above the reference: it says "this is a true story", shows missing children and a clown; we never claim a story is true, never harm children, never copy its characters or plot.
 Where the older rules below disagree with this section (scene count, caption placement, pauses, sound), this section wins.
 

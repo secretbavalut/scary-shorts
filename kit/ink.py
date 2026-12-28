@@ -178,12 +178,13 @@ class Pen:
 
 # ================= shot -> frames =================
 class Shot:
-    """layers drawn once. move=(zoom from, zoom to, pan x from, to, pan y from, to); sway = hand-held drift in px"""
-    def __init__(s,layers,move=(1.0,1.10,0,0,0,0),sway=7,focus=(540,860),seed=0,live=None,grade=1.0,word_y=None): s.wy=word_y; s.L,s.m,s.sw,s.f,s.sd,s.live,s.g=layers,move,sway,focus,seed,live,grade
-    def frame(s,p,t):
+    """layers drawn once. move=(zoom from, zoom to, pan x from, to, pan y from, to); sway = hand-held drift in px; punch=(zoom, x, y[, word_y]) = closer framing after the "punch" word"""
+    def __init__(s,layers,move=(1.0,1.10,0,0,0,0),sway=7,focus=(540,860),seed=0,live=None,grade=1.0,word_y=None,punch=None): s.wy=word_y; s.pu=punch; s.L,s.m,s.sw,s.f,s.sd,s.live,s.g=layers,move,sway,focus,seed,live,grade
+    def frame(s,p,t,close=False):
         z0,z1,x0,x1,y0,y1=s.m; e=p; img=None; ph=s.sd*1.7; sx=s.sw*(math.sin(t*1.9+ph)+.5*math.sin(t*3.7+ph*2)); sy=s.sw*.8*(math.sin(t*1.5+ph*3)+.5*math.sin(t*4.3)); r=.18*math.sin(t*1.3+ph)*s.sw/7
         for L in s.L:
             z=1+(lerp(z0,z1,e)-1)*L.depth; M=cv2.getRotationMatrix2D((s.f[0]+B,s.f[1]+B),r,z); M[0,2]+=-B+(lerp(x0,x1,e)+sx)*L.depth; M[1,2]+=-B+(lerp(y0,y1,e)+sy)*L.depth
+            if close: k,X,Y=s.pu[:3]; M=np.array([[k,0,W/2-k*X],[0,k,H*.44-k*Y]])@np.vstack([M,[0,0,1]])
             buf=L.buf
             a=cv2.warpAffine(buf,M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE if img is None else cv2.BORDER_CONSTANT)
             if img is None: img=a[:,:,:3].copy()
@@ -219,9 +220,9 @@ def render(SHOTS,path,y=1240,size=74,only=None):
     def one(f,cache={}):
         i=max(j for j in range(len(ids)) if st[j]<=f)
         if cache.get('i')!=i: cache.update(i=i,s=SHOTS[ids[i]]())
-        s=cache['s']; n=st[i+1]-st[i]; t=(f-st[i])/FPS; img=grade(s.frame((f-st[i])/max(1,n-1),t),s.g); tt=f/FPS+.02
+        s=cache['s']; n=st[i+1]-st[i]; t=(f-st[i])/FPS; pt=T['shots'][i].get('punch'); cl=bool(pt and s.pu and f/FPS>=pt); wy=(s.pu[3] if cl and len(s.pu)>3 else s.wy) or y; img=grade(s.frame((f-st[i])/max(1,n-1),t,cl),s.g); tt=f/FPS+.02
         for w,a,b in T['words']:
-            if a<=tt<b: img=word(img,w,s.wy or y,size)
+            if a<=tt<b: img=word(img,w,wy,size)
         left=(N-f)/FPS
         if left<.5: img=glitch(img,min(1,(.55-left)*2.4),f)
         return img

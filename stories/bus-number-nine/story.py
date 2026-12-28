@@ -117,7 +117,7 @@ def room(seed,col='#24432f'):
 
 # ---------------- shots ----------------
 def S_bus():
-    A=night(1); M=Layer(1.0); p=Pen(M.c,2); road(p); busfront(p,540,1560,.98,faces=((150,'t'),(-120,'d'))); return Shot([A,M,tree_front(-1,5)],(1.02,1.16,30,-20,10,-10),focus=(600,980),seed=1)
+    A=night(1); M=Layer(1.0); p=Pen(M.c,2); road(p); busfront(p,540,1560,.98,faces=((150,'t'),(-120,'d'))); return Shot([A,M,tree_front(-1,5)],(1.02,1.16,30,-20,10,-10),focus=(600,980),seed=1,punch=(1.75,690,960))
 def queue(p,xs,z0,y,look,extra=None):
     for i,(x,d) in enumerate(xs): rider(p,i+d,x,y+p.r.uniform(-16,16),z0,look,'flat',0)
 def S_board():
@@ -171,7 +171,7 @@ def S_cctv():
     q.shape([(90,500),(980,500),(1000,540),(1000,1370),(980,1410),(90,1410),(70,1370),(70,540)],'#2f473f',lw=12,smooth_=False,shade=None,inner=scr); glow(c,540,900,900,'#9fe0c0',.10); [q.oval(820+i*80,1455,18,18,'#8c8674',lw=5) for i in range(3)]
     def live(img,t,p_):
         Y=int((t*420)%1500)+300; img[Y:Y+46]=cv2.add(img[Y:Y+46],(16,24,16,0)); return img
-    return Shot([A,M],(1.0,1.36,0,-60,0,20),focus=(720,980),seed=9,sway=5,live=live)
+    return Shot([A,M],(1.0,1.36,0,-60,0,20),focus=(720,980),seed=9,sway=5,live=live,punch=(1.4,700,1080))
 def S_driver():
     A=interior(26); M=Layer(1.0); p=Pen(M.c,27); seats(p,[(210,1080,.9),(870,1080,.9)]); F=Layer(1.35); q=Pen(F.c,28); driver(q,540,930,1.5,(0,6),'grit',1); 
     q.shape([(150,1700),(260,1520),(540,1450),(820,1520),(930,1700),(960,1900),(860,1900),(800,1720),(540,1560),(280,1720),(220,1900),(120,1900)],'#14171a',lw=9,rim='#4d5a60'); q.hand(300,1540,1.5,'#c09068',2.6,1); q.hand(790,1540,1.5,'#c09068',-2.6,-1); return Shot([A,M,F],(1.02,1.14,14,-14,0,0),focus=(540,950),seed=10)
@@ -217,7 +217,7 @@ def S_doors():
     vgrad(c,X,560,390,1070,[(0,'#05090b',.2),(1,'#05090b',.9)]); 
     for j in range(3): p.box(X+4,1420+j*80,384,30,'#4a5458',lw=7)
     p.line([(X+330,760),(X+330,1420)],18,col='#c9b98a',smooth_=False,taper=False); 
-    glow(c,300,900,800,'#aab4ac',.14); return Shot([A,M],(1.0,1.20,0,0,0,-20),focus=(330,1100),seed=17)
+    glow(c,300,900,800,'#aab4ac',.14); return Shot([A,M],(1.0,1.20,0,0,0,-20),focus=(330,1100),seed=17,punch=(1.45,330,1000))
 def S_note():
     A=Layer(.9); p=Pen(A.c,48); rect(A.c,-B,-B,LW,LH,'#4a2f1c'); 
     for i in range(12): p.box(-B,-B+i*200,LW,196,('#5a3a22','#523420')[i%2],lw=7,shade=(0,16),hatch=10)
@@ -227,10 +227,10 @@ def S_note():
     for (a,b,y) in (('11','12',-340),('11','12',-250),('11','12',-160)): text(c,f'ON {a}   OFF {b}',0,y,84,'HorrorHand','#2b2620')
     text(c,'ON',-190,190,170,'HorrorHand','#1a1512'); text(c,'0',-170,390,230,'HorrorHand','#7d1f1c'); text(c,'OFF',180,190,170,'HorrorHand','#1a1512'); text(c,'2',190,390,230,'HorrorHand','#7d1f1c'); q.line([(90,420),(190,434),(300,416)],12,col='#7d1f1c'); q.line([(100,446),(200,456),(290,440)],7,col='#7d1f1c'); c.restore()
     c.save(); c.translate(900,1300); c.rotate(.6); q.box(-16,-330,32,420,'#c9962e',lw=7,shade=(10,0)); q.shape([(-16,90),(16,90),(0,150)],'#d9b98a',smooth_=False,lw=6); c.restore()
-    F=Layer(1.5); f=Pen(F.c,50); glow(F.c,240,60,900,'#ffe3a0',.28); f.shape([(-120,-120),(260,-160),(330,60),(60,170),(-140,120)],'#22303a',lw=11,hatch=14,rim='#7a94a4'); return Shot([A,M,F],(1.0,1.30,0,-20,0,-120),focus=(540,1180),seed=18,word_y=800)
+    F=Layer(1.5); f=Pen(F.c,50); glow(F.c,240,60,900,'#ffe3a0',.28); f.shape([(-120,-120),(260,-160),(330,60),(60,170),(-140,120)],'#22303a',lw=11,hatch=14,rim='#7a94a4'); return Shot([A,M,F],(1.0,1.30,0,-20,0,-120),focus=(540,1180),seed=18,word_y=800,punch=(1.5,760,1180,1330))
 def S_end():
     A=night(51); M=Layer(1.0); p=Pen(M.c,52); road(p); busfront(p,540,1660,1.22,faces=((135,'t'),(-125,'n'))); 
-    return Shot([A,M,tree_front(1,53,1100)],(1.0,1.55,0,0,0,40),focus=(545,960),seed=19,sway=9)
+    return Shot([A,M,tree_front(1,53,1100)],(1.0,1.55,0,0,0,40),focus=(545,960),seed=19,sway=9,punch=(1.4,545,930))
 SHOTS={k[2:]:v for k,v in list(globals().items()) if k.startswith('S_')}
 if __name__=='__main__':
     if sys.argv[1]=='still':      # story.py still out.jpg id id ...
