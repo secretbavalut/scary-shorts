@@ -6,8 +6,8 @@ Slots: 10:00 and 16:00 Rome time. The owner approved automatic public posting. T
 ## Steps
 1. `bash kit/setup.sh` (fonts, voice, speech check; about a minute).
 2. Metricool `getScheduledPosts` for today, 00:00-23:59, brand 9217917. A slot is taken if a YouTube or TikTok post sits within 30 minutes of it. Fill only free slots that are still at least 15 minutes away. Never post twice in a slot, never touch posts you did not make.
-3. Read `stories/LOG.md` (every story so far) and look at one earlier `stories/*/story.py` + `sound.py` for how the kit is used. For each free slot, write a new story.
-4. Create `stories/<slug>/` with `script.json`, `story.py`, `sound.py`. Preview first, from a scratch copy: `PYTHONPATH=<repo>/kit python3 story.py still s.jpg 1@2 2@2 ...` (scene@seconds) and LOOK at the picture. Fix, then build.
+3. Read `stories/LOG.md` (every story so far) and read `stories/bus-number-nine/` (script.json, story.py, sound.py) for how the ink kit is used. For each free slot, write a new story.
+4. Create `stories/<slug>/` with `script.json`, `story.py`, `sound.py`. Preview first, from a scratch copy, with the INK commands below, and LOOK at the picture. Fix, then build.
 5. `bash kit/build_ink.sh stories/<slug>` (see INK below; `build.sh` is only for the older stories) -> `/tmp/shorts/<slug>/<slug>.mp4` + `qa.png`. Look at qa.png. Read the timing, voice level and WROTE/HEARD lines.
 6. `bash kit/host.sh /tmp/shorts/<slug>/<slug>.mp4 YYYY-MM-DD-HH-<slug>.mp4` prints a public link.
 7. Metricool `createScheduledPost` as below. Its answer must show `media` on static.metricool.com and status PENDING.
@@ -25,7 +25,7 @@ Text (description): one or two sentences plus 3-4 hashtags such as #scarystories
 - Must differ from EVERY story in the log in premise, place, twist type and main image. The two videos of one day must differ from each other too. YouTube penalises near-identical mass-produced videos, so also change the palette (each story gets its own two or three colours), the shots, the caption placement and the sound palette. Do not re-dress an earlier story.py: draw new places and objects. Vary the narrator across stories: bm_george, bm_lewis, am_michael, am_fenrir, bf_emma, af_heart (INK style: the male ones).
 
 ## House style from 2026-12-28: INK (the owner sent a reference video and asked to replicate how it is made)
-Every new story uses this style. Working example: `stories/bus-number-nine/` (sample, not posted). Tools: `kit/ink.py` (drawing, camera, one-word captions, ending glitch), `kit/narrate.py` (voice + word timing + cuts), `kit/inkmix.py`, `kit/heard_ink.py`.
+APPROVED by the owner on 2026-12-28 ("do them this way from now on, with different stories"): every new video uses this style, picture, cutting AND voice. Do not go back to the older look. Working example: `stories/bus-number-nine/` (sample, not posted): copy its method, never its story, characters or drawings. Tools: `kit/ink.py` (drawing, camera, one-word captions, ending glitch), `kit/narrate.py` (voice + word timing + cuts), `kit/inkmix.py`, `kit/heard_ink.py`.
 Files: `script.json` (`voice, speed .95, gap .10, shots:[{id,text}]`), `story.py` (one `S_<id>()` per shot returning a `Shot`), `sound.py` (writes `bed.wav`).
 Preview: copy the folder to scratch, `python3 kit/narrate.py`, then `PYTHONPATH=<repo>/kit python3 story.py still s.jpg id id ...`. Build: `bash kit/build_ink.sh stories/<slug>` (about 3-4 minutes), in place of `build.sh`.
 
