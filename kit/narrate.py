@@ -32,7 +32,7 @@ for sh in S['shots']:
     for q in range(1,len(parts),2): c+=len(parts[q-1].split()); pz[c]=float(parts[q])
     sp=sh.get('speed',S['speed']); x,sr=k.create(text,voice=VO,speed=sp/PI,lang=LANG); assert sr==SR
     if PI!=1: x=resample_poly(x,200,int(round(200*PI)))          # slower tape = deeper voice, length already compensated
-    e=np.convolve(np.abs(x),np.ones(480)/480,'same'); i=np.where(e>.010)[0]; x=x[max(0,i[0]-300):i[-1]+1200]; x[-500:]*=np.linspace(1,0,500); x/=np.sqrt(np.mean(x[np.abs(x)>.02]**2))/.13
+    e=np.convolve(np.abs(x),np.ones(480)/480,'same'); i=np.where(e>.0025)[0]; x=x[max(0,i[0]-300):i[-1]+1500]; x[-500:]*=np.linspace(1,0,500); x/=np.sqrt(np.mean(x[np.abs(x)>.02]**2))/.13
     if shots: g=sh.get('gap',S['gap']); pos.append(np.zeros(int(g*SR))); t+=g
     ws=text.split(); T,heard,n=align(x,ws); hu=sh.get('hush',0)
     if hu: lo=sosfilt(butter(1,[90,3400],'band',fs=SR,output='sos'),x); x=((1-.55*hu)*x+.55*hu*lo)*(1-.30*hu)
