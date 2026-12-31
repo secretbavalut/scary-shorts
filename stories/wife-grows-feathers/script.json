@@ -82,7 +82,7 @@
 },
 {
 "id": "knock",
-"text": "I put my ear to one of them. [.4] Something knocked.",
+"text": "I put my ear to one of them. [.4] Something was knocking.",
 "speed": 0.81,
 "hush": 0.3,
 "gap": 0.35,
@@ -103,7 +103,7 @@
 },
 {
 "id": "ask",
-"text": "I asked her, what do they eat?",
+"text": "So I asked her. What do they eat?",
 "speed": 0.87,
 "gap": 0.45
 },
