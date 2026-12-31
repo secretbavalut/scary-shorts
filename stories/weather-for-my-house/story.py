@@ -13,7 +13,7 @@ def girl(q,x,y,z,mood='smile',look=(0,0),point=None,papers=False):
     [q.line([(x+s*(20+k*14)*z,y-28*z),(x+s*(16+k*18)*z,y-44*z)],4*z) for s in (-1,1) for k in range(3)]
     if mood=='smile': q.teeth(x,y+86*z,104*z,36*z,z,n=9,curve=20*z)
     elif mood=='worry': q.line([(x-26*z,y+96*z),(x,y+84*z),(x+26*z,y+96*z)],10*z,col='#c03a5a')
-    else: q.oval(x,y+94*z,24*z,18*z,'#3a0c1c',lw=6*z,shade=None); [q.line([(x+(s*30+k*14)*z,y+30*z),(x+(s*34+k*15)*z,y+64*z),(x+(s*32+k*14)*z,y+(92+k*s*8)*z)],8*z,col='#2a2a3a',a=.85) for k in (0,1)] for s in (-1,1)]
+    else: q.oval(x,y+94*z,24*z,18*z,'#3a0c1c',lw=6*z,shade=None); [[q.line([(x+(s*30+k*14)*z,y+30*z),(x+(s*34+k*15)*z,y+64*z),(x+(s*32+k*14)*z,y+(92+k*s*8)*z)],8*z,col='#2a2a3a',a=.85) for k in (0,1)] for s in (-1,1)]
     if point: px,py=point; m=1 if px>x else -1; q.arm([(x+m*120*z,y+240*z),(x+m*200*z,y+350*z),(px,py)],[96*z,80*z,60*z],CYN,lw=9*z,rim='#e0ffff'); q.hand(px,py,1.0*z,'#f0c4a8',math.pi+m*.3,-m); q.arm([(px,py-60*z),(px+m*14*z,py-110*z)],[20*z,12*z],'#f0c4a8',lw=5*z)
 def housemap(q,x,y,z,marks=()):
     """cut-away plan of the narrator's house: rooms by name"""

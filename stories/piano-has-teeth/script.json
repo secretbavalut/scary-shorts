@@ -25,7 +25,7 @@
 },
 {
 "id": "tooth",
-"text": "I looked closer. It was a tooth.",
+"text": "I looked again. It was a tooth.",
 "speed": 0.85,
 "hush": 0.25,
 "gap": 0.3,
@@ -66,7 +66,7 @@
 },
 {
 "id": "eat",
-"text": "On Sunday, my bread hurt when I bit it.",
+"text": "On Sunday, it hurt to eat my bread.",
 "speed": 0.9,
 "gap": 0.4
 },
