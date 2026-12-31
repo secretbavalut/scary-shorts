@@ -1,0 +1,132 @@
+{
+"title": "The Spiders in My Attic Are Making a Wedding Dress",
+"slug": "spiders-made-a-dress",
+"style": "ink",
+"voice": {
+"am_onyx": 0.55,
+"bm_lewis": 0.45
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "attic",
+"text": "The spiders in my attic [.35] are making a wedding dress.",
+"speed": 0.9,
+"punch": 5
+},
+{
+"id": "glove",
+"text": "First, I found one white glove.",
+"speed": 0.95,
+"gap": 0.35
+},
+{
+"id": "veil",
+"text": "Then a veil, as thin as smoke.",
+"speed": 0.9,
+"hush": 0.2,
+"gap": 0.22
+},
+{
+"id": "dress",
+"text": "Then the dress, [.35] hanging from the roof.",
+"speed": 0.87,
+"gap": 0.25,
+"punch": 3
+},
+{
+"id": "priest",
+"text": "My brother said, just sweep it away.",
+"speed": 1.0,
+"gap": 0.35
+},
+{
+"id": "broom",
+"text": "I tried. By morning, they had mended it.",
+"speed": 0.93,
+"gap": 0.3,
+"punch": 2
+},
+{
+"id": "sleeve",
+"text": "And they had added more sleeves. [.4] Eight of them.",
+"speed": 0.85,
+"hush": 0.3,
+"gap": 0.35,
+"punch": 6
+},
+{
+"id": "trunk",
+"text": "In an old trunk, I found my mother's letter.",
+"speed": 0.96,
+"gap": 0.4
+},
+{
+"id": "letter",
+"text": "The house was free, she wrote. [.3] But it was not a gift.",
+"speed": 0.9,
+"gap": 0.3,
+"punch": 6
+},
+{
+"id": "baby",
+"text": "You were promised, the day we moved in.",
+"speed": 0.85,
+"hush": 0.35,
+"gap": 0.35
+},
+{
+"id": "ring",
+"text": "That night, I woke with something on my finger.",
+"speed": 0.9,
+"gap": 0.45
+},
+{
+"id": "ring2",
+"text": "A ring, [.35] spun from silk.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.25,
+"punch": 2
+},
+{
+"id": "door",
+"text": "I ran for the front door. It was stitched shut.",
+"speed": 0.94,
+"gap": 0.4,
+"punch": 6
+},
+{
+"id": "guests",
+"text": "On every chair, thousands of them were waiting.",
+"speed": 0.88,
+"gap": 0.35
+},
+{
+"id": "music",
+"text": "Then the attic stairs, [.35] began to creak.",
+"speed": 0.86,
+"hush": 0.3,
+"gap": 0.4,
+"punch": 4
+},
+{
+"id": "steps",
+"text": "One step. Two steps. [.4] Eight steps at once.",
+"speed": 0.84,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "end",
+"text": "She lifted her veil. [.55] And all her eyes were on me.",
+"speed": 0.78,
+"hush": 0.4,
+"gap": 0.5,
+"punch": 4
+}
+]
+}

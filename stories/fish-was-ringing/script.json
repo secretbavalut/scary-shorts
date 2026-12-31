@@ -1,0 +1,129 @@
+{
+"title": "I Caught a Fish, and It Was Ringing",
+"slug": "fish-was-ringing",
+"style": "ink",
+"voice": {
+"bm_lewis": 0.5,
+"am_michael": 0.5
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "ring",
+"text": "I caught a fish, [.35] and it was ringing.",
+"speed": 0.9,
+"punch": 4
+},
+{
+"id": "knife",
+"text": "So I cut it open. There was a phone inside.",
+"speed": 0.95,
+"gap": 0.35,
+"punch": 5
+},
+{
+"id": "crack",
+"text": "It had the same crack in the screen as mine.",
+"speed": 0.96,
+"gap": 0.3
+},
+{
+"id": "pocket",
+"text": "But mine [.3] was still in my pocket.",
+"speed": 0.87,
+"hush": 0.25,
+"gap": 0.3,
+"punch": 2
+},
+{
+"id": "name",
+"text": "The name on the screen was my own.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "answer",
+"text": "I answered. Somebody was crying.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "voice",
+"text": "Then my own voice said, [.4] don't pull up the next one.",
+"speed": 0.84,
+"hush": 0.35,
+"gap": 0.3,
+"punch": 5
+},
+{
+"id": "radio",
+"text": "I called the harbor. They told me it was a joke.",
+"speed": 1.0,
+"gap": 0.4
+},
+{
+"id": "line",
+"text": "But my line was already pulling.",
+"speed": 0.92,
+"gap": 0.35
+},
+{
+"id": "hand",
+"text": "First, a hand came over the side.",
+"speed": 0.88,
+"gap": 0.4
+},
+{
+"id": "coat",
+"text": "Then a yellow raincoat, just like mine.",
+"speed": 0.9,
+"gap": 0.3
+},
+{
+"id": "face",
+"text": "It lifted its head. [.4] It had my face.",
+"speed": 0.83,
+"hush": 0.3,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "take",
+"text": "It smiled, and took my place at the wheel.",
+"speed": 0.92,
+"gap": 0.4
+},
+{
+"id": "fall",
+"text": "And the water [.3] closed over me.",
+"speed": 0.86,
+"gap": 0.35,
+"punch": 3
+},
+{
+"id": "dark",
+"text": "Now it is dark in here, and warm, and it moves.",
+"speed": 0.88,
+"hush": 0.3,
+"gap": 0.5
+},
+{
+"id": "call",
+"text": "But I still have my phone. So I call, and I call.",
+"speed": 0.9,
+"gap": 0.35,
+"punch": 6
+},
+{
+"id": "end",
+"text": "And when I finally answer, I say, [.55] don't pull up the next one.",
+"speed": 0.78,
+"hush": 0.4,
+"gap": 0.45,
+"punch": 7
+}
+]
+}

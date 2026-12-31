@@ -1,0 +1,136 @@
+{
+"title": "My Pumpkins Are Growing My Family's Faces",
+"slug": "pumpkins-have-faces",
+"style": "ink",
+"voice": {
+"bm_lewis": 0.55,
+"am_onyx": 0.45
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.94,
+"shots": [
+{
+"id": "field",
+"text": "My pumpkins are growing [.35] my family's faces.",
+"speed": 0.9,
+"punch": 4
+},
+{
+"id": "mole",
+"text": "The first one had my father's crooked nose.",
+"speed": 0.96,
+"gap": 0.35
+},
+{
+"id": "smile",
+"text": "The next one, my sister's smile.",
+"speed": 0.92
+},
+{
+"id": "gran",
+"text": "Then my grandmother. [.35] She was still breathing.",
+"speed": 0.85,
+"hush": 0.3,
+"gap": 0.28,
+"punch": 3
+},
+{
+"id": "neigh",
+"text": "My neighbor laughed. Pumpkins can look like anything.",
+"speed": 1.0,
+"gap": 0.38
+},
+{
+"id": "knife",
+"text": "Then he cut one open.",
+"speed": 0.94,
+"gap": 0.25
+},
+{
+"id": "teeth",
+"text": "There were no seeds inside. [.4] Only teeth.",
+"speed": 0.85,
+"hush": 0.3,
+"gap": 0.3,
+"punch": 5
+},
+{
+"id": "phone",
+"text": "I called my father. Nobody answered.",
+"speed": 0.95,
+"gap": 0.4
+},
+{
+"id": "house",
+"text": "I drove to his house. All the beds were full of leaves.",
+"speed": 0.93,
+"gap": 0.25,
+"punch": 5
+},
+{
+"id": "vines",
+"text": "And green vines, [.3] ran out of every window.",
+"speed": 0.87,
+"hush": 0.25,
+"gap": 0.25,
+"punch": 3
+},
+{
+"id": "back",
+"text": "They all led back [.35] to my field.",
+"speed": 0.86,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "count",
+"text": "I counted the faces. My whole family was there.",
+"speed": 0.93,
+"gap": 0.4
+},
+{
+"id": "miss",
+"text": "Everyone, [.4] except me.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.3,
+"punch": 1
+},
+{
+"id": "safe",
+"text": "I thought that meant I was safe.",
+"speed": 0.92,
+"gap": 0.4
+},
+{
+"id": "itch",
+"text": "Then the back of my neck began to itch.",
+"speed": 0.88,
+"gap": 0.35
+},
+{
+"id": "stem",
+"text": "I reached up. [.45] And I felt a stem.",
+"speed": 0.82,
+"hush": 0.35,
+"gap": 0.3,
+"punch": 3
+},
+{
+"id": "wake",
+"text": "Behind me, all the faces opened their eyes.",
+"speed": 0.86,
+"gap": 0.5
+},
+{
+"id": "end",
+"text": "And my father whispered, [.55] this one is ready.",
+"speed": 0.79,
+"hush": 0.25,
+"gap": 0.45,
+"punch": 4
+}
+]
+}

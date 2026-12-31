@@ -1,0 +1,134 @@
+{
+"title": "Every Night, My House Grows a New Door",
+"slug": "new-door-every-night",
+"style": "ink",
+"voice": {
+"am_fenrir": 0.55,
+"am_onyx": 0.45
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "door",
+"text": "Every night, my house [.35] grows a new door.",
+"speed": 0.9,
+"punch": 4
+},
+{
+"id": "mouse",
+"text": "The first one was as small as a mouse.",
+"speed": 0.96,
+"gap": 0.35
+},
+{
+"id": "stairs",
+"text": "The second one was under the stairs.",
+"speed": 0.95,
+"gap": 0.25
+},
+{
+"id": "ceil",
+"text": "The third was on the ceiling.",
+"speed": 0.9,
+"gap": 0.25
+},
+{
+"id": "build",
+"text": "I called a builder. He tapped the wall.",
+"speed": 0.98,
+"gap": 0.38
+},
+{
+"id": "solid",
+"text": "He said, behind these doors, [.3] there is nothing.",
+"speed": 0.9,
+"gap": 0.25,
+"punch": 5
+},
+{
+"id": "knock",
+"text": "But that night, [.35] nothing knocked.",
+"speed": 0.82,
+"hush": 0.3,
+"gap": 0.4,
+"punch": 3
+},
+{
+"id": "nail",
+"text": "I nailed them shut, one by one.",
+"speed": 0.97,
+"gap": 0.4
+},
+{
+"id": "gone",
+"text": "By morning, the nails were on my pillow.",
+"speed": 0.88,
+"hush": 0.25,
+"gap": 0.35
+},
+{
+"id": "row",
+"text": "The doors kept coming. The hall, the kitchen, the bedroom.",
+"speed": 0.97,
+"gap": 0.35
+},
+{
+"id": "close",
+"text": "Every night, one step closer [.35] to my bed.",
+"speed": 0.86,
+"hush": 0.25,
+"gap": 0.3,
+"punch": 5
+},
+{
+"id": "chair",
+"text": "So last night, I stayed awake, and watched the walls.",
+"speed": 0.94,
+"gap": 0.4
+},
+{
+"id": "none",
+"text": "No door came. [.35] The house was silent.",
+"speed": 0.9,
+"gap": 0.35,
+"punch": 3
+},
+{
+"id": "relief",
+"text": "I thought it was finally over.",
+"speed": 0.93,
+"gap": 0.4
+},
+{
+"id": "itch",
+"text": "Then I felt something cold, under my shirt.",
+"speed": 0.87,
+"gap": 0.4
+},
+{
+"id": "handle",
+"text": "It was a small, brass handle.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.35
+},
+{
+"id": "chest",
+"text": "There is a door, [.45] in my chest.",
+"speed": 0.82,
+"gap": 0.45,
+"punch": 4
+},
+{
+"id": "end",
+"text": "And this time, they are knocking [.55] from the inside.",
+"speed": 0.77,
+"hush": 0.45,
+"gap": 0.5,
+"punch": 6
+}
+]
+}

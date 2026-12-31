@@ -1,0 +1,139 @@
+{
+"title": "The Ants in My Kitchen Are Trying to Warn Me",
+"slug": "ants-write-to-me",
+"style": "ink",
+"voice": {
+"am_michael": 0.6,
+"am_fenrir": 0.4
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.97,
+"shots": [
+{
+"id": "hello",
+"text": "The ants in my kitchen [.35] are writing to me.",
+"speed": 0.92,
+"punch": 5
+},
+{
+"id": "word1",
+"text": "On Monday, they wrote one word. [.35] Hello.",
+"speed": 0.93,
+"gap": 0.35,
+"punch": 6
+},
+{
+"id": "film",
+"text": "I showed my landlord. By then, they were just ants.",
+"speed": 1.0,
+"gap": 0.3
+},
+{
+"id": "word2",
+"text": "On Tuesday, they wrote, [.35] he is here.",
+"speed": 0.87,
+"hush": 0.25,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "look",
+"text": "I checked every room. I was alone.",
+"speed": 0.94,
+"gap": 0.35
+},
+{
+"id": "word3",
+"text": "On Wednesday, [.3] he likes the walls.",
+"speed": 0.85,
+"hush": 0.35,
+"gap": 0.35,
+"punch": 2
+},
+{
+"id": "call",
+"text": "So I called an exterminator.",
+"speed": 0.99,
+"gap": 0.4
+},
+{
+"id": "man",
+"text": "He came in a white suit, and a long, black mask.",
+"speed": 0.93,
+"gap": 0.25,
+"punch": 6
+},
+{
+"id": "spray",
+"text": "He sprayed for an hour. He never said a word.",
+"speed": 0.92,
+"gap": 0.3
+},
+{
+"id": "dead",
+"text": "When he was done, [.3] every ant was dead.",
+"speed": 0.88,
+"gap": 0.3,
+"punch": 4
+},
+{
+"id": "sleep",
+"text": "I went to bed, and I finally felt safe.",
+"speed": 0.95,
+"gap": 0.4
+},
+{
+"id": "few",
+"text": "At midnight, nine ants crawled up my wall.",
+"speed": 0.88,
+"hush": 0.25,
+"gap": 0.4
+},
+{
+"id": "slow",
+"text": "They were dying. But they wrote [.35] one more line.",
+"speed": 0.86,
+"hush": 0.3,
+"gap": 0.3,
+"punch": 5
+},
+{
+"id": "never",
+"text": "He never left.",
+"speed": 0.78,
+"hush": 0.4,
+"gap": 0.55
+},
+{
+"id": "window",
+"text": "I looked outside. His van was still there.",
+"speed": 0.9,
+"gap": 0.5,
+"punch": 3
+},
+{
+"id": "ring",
+"text": "Then my phone rang. It was the exterminator.",
+"speed": 0.94,
+"gap": 0.4,
+"punch": 4
+},
+{
+"id": "sorry",
+"text": "He said, sorry. [.3] I can only come tomorrow.",
+"speed": 0.88,
+"gap": 0.3,
+"punch": 3
+},
+{
+"id": "end",
+"text": "And behind my bedroom wall, [.55] something hissed.",
+"speed": 0.77,
+"hush": 0.45,
+"gap": 0.5,
+"punch": 5
+}
+]
+}

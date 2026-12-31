@@ -1,0 +1,136 @@
+{
+"title": "The Hair in My Barbershop Won't Stop Growing",
+"slug": "barbershop-hair",
+"style": "ink",
+"voice": {
+"am_onyx": 0.6,
+"bm_george": 0.4
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "floor",
+"text": "The hair on my barbershop floor [.35] keeps growing.",
+"speed": 0.9,
+"punch": 6
+},
+{
+"id": "sweep",
+"text": "I sweep it up at night. By morning, it is back.",
+"speed": 0.96,
+"gap": 0.35
+},
+{
+"id": "long",
+"text": "Longer, thicker, [.3] and warm.",
+"speed": 0.86,
+"hush": 0.25,
+"gap": 0.25,
+"punch": 2
+},
+{
+"id": "drain",
+"text": "I burned it. It grew out of the sink.",
+"speed": 0.95,
+"gap": 0.35,
+"punch": 3
+},
+{
+"id": "plumb",
+"text": "The plumber pulled for an hour. He found no end.",
+"speed": 0.97,
+"gap": 0.35
+},
+{
+"id": "eye",
+"text": "He only found [.35] a tooth.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.25,
+"punch": 3
+},
+{
+"id": "mirror",
+"text": "Then my customers stopped coming.",
+"speed": 0.95,
+"gap": 0.4
+},
+{
+"id": "hats",
+"text": "But their hats were still on the hooks.",
+"speed": 0.88,
+"hush": 0.25,
+"gap": 0.3
+},
+{
+"id": "lock",
+"text": "Last night, I locked the shop, and turned around.",
+"speed": 0.95,
+"gap": 0.4
+},
+{
+"id": "chair",
+"text": "Somebody was sitting [.4] in my chair.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.35,
+"punch": 3
+},
+{
+"id": "slow",
+"text": "I turned him slowly to the light.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "man",
+"text": "He had no face. [.35] He was only hair.",
+"speed": 0.85,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "voice",
+"text": "But he spoke, in all their voices.",
+"speed": 0.87,
+"hush": 0.3,
+"gap": 0.35
+},
+{
+"id": "trim",
+"text": "Just a little off the top, please.",
+"speed": 0.86,
+"gap": 0.4
+},
+{
+"id": "cut",
+"text": "My hands were shaking, but I cut.",
+"speed": 0.93,
+"gap": 0.4
+},
+{
+"id": "blood",
+"text": "And every hair I cut, [.35] screamed.",
+"speed": 0.84,
+"gap": 0.35,
+"punch": 5
+},
+{
+"id": "done",
+"text": "When I finished, he stood up, and he smiled.",
+"speed": 0.9,
+"gap": 0.45
+},
+{
+"id": "end",
+"text": "He held out the scissors, and said, [.55] now you.",
+"speed": 0.77,
+"hush": 0.4,
+"gap": 0.45,
+"punch": 7
+}
+]
+}

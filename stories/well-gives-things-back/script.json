@@ -1,0 +1,136 @@
+{
+"title": "The Well in My Garden Gives Everything Back",
+"slug": "well-gives-things-back",
+"style": "ink",
+"voice": {
+"bm_lewis": 0.6,
+"am_michael": 0.4
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.94,
+"shots": [
+{
+"id": "well",
+"text": "The well in my garden [.35] gives everything back.",
+"speed": 0.9,
+"punch": 5
+},
+{
+"id": "coin",
+"text": "I dropped in a coin. By morning, I had two.",
+"speed": 0.95,
+"gap": 0.35
+},
+{
+"id": "clock",
+"text": "I dropped in a broken clock. It came back working.",
+"speed": 0.96,
+"gap": 0.25
+},
+{
+"id": "ticks",
+"text": "But it ran [.35] backwards.",
+"speed": 0.86,
+"hush": 0.25,
+"gap": 0.25,
+"punch": 3
+},
+{
+"id": "friend",
+"text": "My friend said the well was a miracle.",
+"speed": 1.0,
+"gap": 0.38
+},
+{
+"id": "dog",
+"text": "Then my old dog fell in.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "back",
+"text": "He came home the next day, young again.",
+"speed": 0.92,
+"gap": 0.35
+},
+{
+"id": "teeth",
+"text": "He wagged his tail. [.35] But he had too many teeth.",
+"speed": 0.86,
+"hush": 0.3,
+"gap": 0.3,
+"punch": 4
+},
+{
+"id": "eat",
+"text": "He never ate. He never slept.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "stare",
+"text": "He just sat by the well, and listened.",
+"speed": 0.88,
+"hush": 0.2,
+"gap": 0.25
+},
+{
+"id": "bark",
+"text": "Last night, I heard a dog bark, [.4] from below.",
+"speed": 0.86,
+"hush": 0.25,
+"gap": 0.4,
+"punch": 7
+},
+{
+"id": "light",
+"text": "So I took a flashlight, and I looked down.",
+"speed": 0.95,
+"gap": 0.35
+},
+{
+"id": "old",
+"text": "There was my old dog, still alive.",
+"speed": 0.88,
+"gap": 0.35
+},
+{
+"id": "man",
+"text": "And next to him, [.45] there was a man.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "coat",
+"text": "He had my coat, and my wedding ring.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "scream",
+"text": "He was screaming, [.35] with my voice.",
+"speed": 0.85,
+"gap": 0.35,
+"punch": 3
+},
+{
+"id": "think",
+"text": "I don't remember falling in.",
+"speed": 0.84,
+"hush": 0.35,
+"gap": 0.55
+},
+{
+"id": "end",
+"text": "But in the mirror, I have [.5] too many teeth.",
+"speed": 0.77,
+"hush": 0.4,
+"gap": 0.5,
+"punch": 6
+}
+]
+}

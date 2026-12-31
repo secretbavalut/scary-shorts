@@ -1,0 +1,129 @@
+{
+"title": "There Is a Tiny Man Living in My Snow Globe",
+"slug": "man-in-the-snow-globe",
+"style": "ink",
+"voice": {
+"am_fenrir": 0.5,
+"bm_lewis": 0.5
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "globe",
+"text": "There is a tiny man [.35] living in my snow globe.",
+"speed": 0.9,
+"punch": 5
+},
+{
+"id": "shop",
+"text": "I bought it from a shop that was closing down.",
+"speed": 0.98,
+"gap": 0.35
+},
+{
+"id": "house",
+"text": "Inside, there was a little house, with a red door.",
+"speed": 0.95,
+"gap": 0.25
+},
+{
+"id": "mine",
+"text": "It looked [.35] exactly like mine.",
+"speed": 0.87,
+"gap": 0.3,
+"punch": 2
+},
+{
+"id": "light",
+"text": "On the first night, a light came on.",
+"speed": 0.92,
+"gap": 0.38
+},
+{
+"id": "walk",
+"text": "On the second, a man walked past the window.",
+"speed": 0.9,
+"hush": 0.2,
+"gap": 0.25
+},
+{
+"id": "glass",
+"text": "So I got my magnifying glass.",
+"speed": 0.99,
+"gap": 0.35
+},
+{
+"id": "coat",
+"text": "He had my sweater. [.3] He had my chair.",
+"speed": 0.88,
+"gap": 0.3,
+"punch": 3
+},
+{
+"id": "hold",
+"text": "And he was looking into [.4] a tiny snow globe.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.35,
+"punch": 5
+},
+{
+"id": "wave",
+"text": "I raised my hand. He raised his.",
+"speed": 0.92,
+"gap": 0.4
+},
+{
+"id": "phone",
+"text": "I wanted to run outside. My red door would not open.",
+"speed": 0.95,
+"gap": 0.4,
+"punch": 5
+},
+{
+"id": "road",
+"text": "I looked out of the window. There was no road.",
+"speed": 0.9,
+"gap": 0.3,
+"punch": 6
+},
+{
+"id": "wall",
+"text": "Only snow, and then, [.4] a wall of glass.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.3,
+"punch": 4
+},
+{
+"id": "dark",
+"text": "And the sky went dark.",
+"speed": 0.86,
+"gap": 0.45
+},
+{
+"id": "fing",
+"text": "Five enormous fingers [.35] closed around the world.",
+"speed": 0.86,
+"gap": 0.35,
+"punch": 3
+},
+{
+"id": "shake",
+"text": "The floor began to shake.",
+"speed": 0.88,
+"gap": 0.4
+},
+{
+"id": "end",
+"text": "And in my living room, [.55] it started to snow.",
+"speed": 0.77,
+"hush": 0.4,
+"gap": 0.5,
+"punch": 5
+}
+]
+}
