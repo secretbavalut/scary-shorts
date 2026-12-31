@@ -1,0 +1,120 @@
+{
+"title": "Something in the Clouds Is Fishing",
+"slug": "clouds-are-fishing",
+"style": "ink",
+"voice": {
+"am_michael": 0.5,
+"bm_lewis": 0.5
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "hook",
+"text": "Last week, a hook came down [.35] out of the clouds.",
+"speed": 0.9,
+"punch": 6
+},
+{
+"id": "sandwich",
+"text": "There was a sandwich on it.",
+"speed": 0.95,
+"gap": 0.35
+},
+{
+"id": "dog",
+"text": "My neighbor's dog took one bite.",
+"speed": 0.95,
+"gap": 0.3
+},
+{
+"id": "up",
+"text": "And he went up, [.35] very fast.",
+"speed": 0.87,
+"hush": 0.2,
+"gap": 0.25,
+"punch": 4
+},
+{
+"id": "police",
+"text": "The police said it was a prank, with a balloon.",
+"speed": 1.0,
+"gap": 0.38
+},
+{
+"id": "wallet",
+"text": "The next day, it was a wallet, full of money.",
+"speed": 0.95,
+"gap": 0.35
+},
+{
+"id": "man",
+"text": "The mailman reached for it.",
+"speed": 0.92,
+"gap": 0.25
+},
+{
+"id": "shoes",
+"text": "We only found his shoes.",
+"speed": 0.85,
+"hush": 0.3,
+"gap": 0.3
+},
+{
+"id": "sky",
+"text": "Now there are hundreds of lines, all over the town.",
+"speed": 0.92,
+"gap": 0.4
+},
+{
+"id": "bait",
+"text": "A new car. A birthday cake. A golden puppy.",
+"speed": 0.92,
+"gap": 0.3
+},
+{
+"id": "learn",
+"text": "It is learning [.35] what we like.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.35,
+"punch": 3
+},
+{
+"id": "inside",
+"text": "So I stay inside, with the curtains closed.",
+"speed": 0.95,
+"gap": 0.4
+},
+{
+"id": "knock",
+"text": "But this morning, somebody knocked on my window.",
+"speed": 0.89,
+"gap": 0.4
+},
+{
+"id": "wife",
+"text": "It was my wife. [.4] She died three years ago.",
+"speed": 0.84,
+"gap": 0.4,
+"punch": 4
+},
+{
+"id": "line",
+"text": "There is a silver line, going up from her back.",
+"speed": 0.88,
+"hush": 0.25,
+"gap": 0.4
+},
+{
+"id": "end",
+"text": "I know that she is bait. [.55] But she said my name.",
+"speed": 0.78,
+"hush": 0.35,
+"gap": 0.5,
+"punch": 6
+}
+]
+}

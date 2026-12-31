@@ -1,0 +1,119 @@
+{
+"title": "My Cat Is Learning to Talk, and I Am Forgetting How",
+"slug": "cat-learns-to-talk",
+"style": "ink",
+"voice": {
+"bm_lewis": 0.55,
+"am_fenrir": 0.45
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.96,
+"shots": [
+{
+"id": "talk",
+"text": "My cat is learning to talk, [.35] and I am forgetting how.",
+"speed": 0.87,
+"punch": 6
+},
+{
+"id": "hello",
+"text": "On Monday, he looked at me, and said, hello.",
+"speed": 0.88,
+"gap": 0.35
+},
+{
+"id": "lost",
+"text": "The next morning, I could not say hello.",
+"speed": 0.89,
+"gap": 0.3
+},
+{
+"id": "milk",
+"text": "On Wednesday, he took the word milk.",
+"speed": 0.88,
+"gap": 0.3
+},
+{
+"id": "name",
+"text": "On Friday, [.3] he took my name.",
+"speed": 0.82,
+"hush": 0.3,
+"gap": 0.3,
+"punch": 2
+},
+{
+"id": "doctor",
+"text": "The doctor said that I was tired.",
+"speed": 0.96,
+"gap": 0.38
+},
+{
+"id": "chair",
+"text": "When I got home, he was sitting in my chair.",
+"speed": 0.89,
+"gap": 0.35
+},
+{
+"id": "glasses",
+"text": "He was wearing my glasses, and reading my mail.",
+"speed": 0.89,
+"gap": 0.25
+},
+{
+"id": "phone",
+"text": "The phone rang. [.3] He answered it, in my voice.",
+"speed": 0.84,
+"hush": 0.25,
+"gap": 0.35,
+"punch": 3
+},
+{
+"id": "wife",
+"text": "My wife came home, and she kissed him.",
+"speed": 0.86,
+"gap": 0.35
+},
+{
+"id": "scream",
+"text": "I tried to scream. [.35] But I only had one sound left.",
+"speed": 0.83,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "floor",
+"text": "The floor felt closer. My hands felt soft.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.4
+},
+{
+"id": "lamp",
+"text": "And I could not stop looking at the birds.",
+"speed": 0.84,
+"gap": 0.35
+},
+{
+"id": "bowl",
+"text": "He put down a bowl of food, on the floor.",
+"speed": 0.84,
+"gap": 0.45
+},
+{
+"id": "pat",
+"text": "He scratched me, behind the ear.",
+"speed": 0.83,
+"gap": 0.35
+},
+{
+"id": "end",
+"text": "And he said, very softly, [.55] who's a good boy?",
+"speed": 0.76,
+"hush": 0.4,
+"gap": 0.45,
+"punch": 5
+}
+]
+}

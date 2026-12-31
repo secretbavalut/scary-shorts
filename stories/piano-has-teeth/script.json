@@ -1,0 +1,124 @@
+{
+"title": "My Old Piano Is Growing Teeth",
+"slug": "piano-has-teeth",
+"style": "ink",
+"voice": {
+"am_onyx": 0.6,
+"am_michael": 0.4
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "piano",
+"text": "My old piano [.35] is growing teeth.",
+"speed": 0.86,
+"punch": 3
+},
+{
+"id": "key",
+"text": "One morning, a white key felt wet.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "tooth",
+"text": "I looked closer. It was a tooth.",
+"speed": 0.85,
+"hush": 0.25,
+"gap": 0.3,
+"punch": 3
+},
+{
+"id": "tuner",
+"text": "The tuner said that old ivory looks like that.",
+"speed": 0.97,
+"gap": 0.38
+},
+{
+"id": "bite",
+"text": "Then he played a chord, [.3] and it bit him.",
+"speed": 0.89,
+"gap": 0.3,
+"punch": 5
+},
+{
+"id": "more",
+"text": "Every night, one more key would change.",
+"speed": 0.89,
+"gap": 0.35
+},
+{
+"id": "sound",
+"text": "And every night, it sounded better.",
+"speed": 0.87,
+"gap": 0.25
+},
+{
+"id": "voice",
+"text": "It didn't sound like music. [.35] It sounded like singing.",
+"speed": 0.82,
+"hush": 0.3,
+"gap": 0.35,
+"punch": 5
+},
+{
+"id": "eat",
+"text": "On Sunday, my bread hurt when I bit it.",
+"speed": 0.9,
+"gap": 0.4
+},
+{
+"id": "gap",
+"text": "I touched my gums. A tooth was missing.",
+"speed": 0.86,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "count",
+"text": "I counted the piano. Then, I counted my mouth.",
+"speed": 0.87,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "match",
+"text": "Together, they made [.35] thirty two.",
+"speed": 0.82,
+"hush": 0.3,
+"gap": 0.3,
+"punch": 3
+},
+{
+"id": "axe",
+"text": "So I took an axe, and I opened the lid.",
+"speed": 0.91,
+"gap": 0.4
+},
+{
+"id": "tongue",
+"text": "Inside, there were no strings. [.35] Only a tongue.",
+"speed": 0.82,
+"gap": 0.35,
+"punch": 5
+},
+{
+"id": "scream",
+"text": "I tried to scream. But no sound came out.",
+"speed": 0.85,
+"gap": 0.4,
+"punch": 4
+},
+{
+"id": "end",
+"text": "And behind me, the piano screamed, [.55] with my voice.",
+"speed": 0.76,
+"hush": 0.35,
+"gap": 0.45,
+"punch": 6
+}
+]
+}

@@ -1,0 +1,121 @@
+{
+"title": "My Grandfather's Clock Has a Heartbeat",
+"slug": "clock-has-a-heartbeat",
+"style": "ink",
+"voice": {
+"bm_lewis": 0.6,
+"am_onyx": 0.4
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.94,
+"shots": [
+{
+"id": "clock",
+"text": "My grandfather's clock [.35] has a heartbeat.",
+"speed": 0.89,
+"punch": 3
+},
+{
+"id": "soft",
+"text": "At first, I thought it was only the ticking.",
+"speed": 0.96,
+"gap": 0.35
+},
+{
+"id": "warm",
+"text": "But the wood was warm. And at night, I heard it breathe.",
+"speed": 0.89,
+"hush": 0.25,
+"gap": 0.3,
+"punch": 5
+},
+{
+"id": "maker",
+"text": "The clockmaker opened it, and closed it again.",
+"speed": 0.96,
+"gap": 0.38
+},
+{
+"id": "leave",
+"text": "He left without his tools.",
+"speed": 0.9,
+"gap": 0.3
+},
+{
+"id": "open",
+"text": "So I looked inside. [.35] There were no gears.",
+"speed": 0.88,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "heart",
+"text": "There was a heart, wrapped in copper wire.",
+"speed": 0.87,
+"hush": 0.25,
+"gap": 0.3
+},
+{
+"id": "slow",
+"text": "When I ran, it beat twice as fast.",
+"speed": 0.93,
+"gap": 0.4
+},
+{
+"id": "sleep",
+"text": "When I slept, it slowed down.",
+"speed": 0.9,
+"gap": 0.25
+},
+{
+"id": "stop",
+"text": "Yesterday, it skipped one beat. [.35] And I fell to the floor.",
+"speed": 0.88,
+"gap": 0.35,
+"punch": 5
+},
+{
+"id": "hospital",
+"text": "At the hospital, the doctor listened to my chest.",
+"speed": 0.96,
+"gap": 0.4
+},
+{
+"id": "again",
+"text": "He listened again. [.3] Then he took a step back.",
+"speed": 0.89,
+"gap": 0.3,
+"punch": 3
+},
+{
+"id": "sick",
+"text": "My mother told me I was very sick, when I was small.",
+"speed": 0.93,
+"gap": 0.4
+},
+{
+"id": "fix",
+"text": "And grandfather [.35] could fix anything.",
+"speed": 0.85,
+"hush": 0.3,
+"gap": 0.3,
+"punch": 2
+},
+{
+"id": "key",
+"text": "There is a small brass key, in the middle of my back.",
+"speed": 0.88,
+"gap": 0.45
+},
+{
+"id": "end",
+"text": "And it is turning, [.55] slower and slower.",
+"speed": 0.76,
+"hush": 0.4,
+"gap": 0.45,
+"punch": 4
+}
+]
+}

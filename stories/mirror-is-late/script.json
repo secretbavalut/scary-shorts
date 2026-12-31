@@ -1,0 +1,121 @@
+{
+"title": "My Bathroom Mirror Is Ten Seconds Late",
+"slug": "mirror-is-late",
+"style": "ink",
+"voice": {
+"am_michael": 0.6,
+"bm_lewis": 0.4
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "late",
+"text": "My bathroom mirror [.35] is ten seconds late.",
+"speed": 0.87,
+"punch": 3
+},
+{
+"id": "wave",
+"text": "I wave. I put my hand down. Then, it waves.",
+"speed": 0.9,
+"gap": 0.35,
+"punch": 7
+},
+{
+"id": "minute",
+"text": "By Monday, it was a whole minute late.",
+"speed": 0.91,
+"gap": 0.35
+},
+{
+"id": "hour",
+"text": "By Friday, it was an hour.",
+"speed": 0.87,
+"gap": 0.25
+},
+{
+"id": "glass",
+"text": "The glass man said it was probably the steam.",
+"speed": 0.97,
+"gap": 0.38
+},
+{
+"id": "empty",
+"text": "I would stand there, and see an empty room.",
+"speed": 0.86,
+"hush": 0.25,
+"gap": 0.35
+},
+{
+"id": "eight",
+"text": "Now, it is eight hours late.",
+"speed": 0.87,
+"gap": 0.4
+},
+{
+"id": "morning",
+"text": "So this morning, I brushed my teeth, [.35] and I watched last night.",
+"speed": 0.85,
+"gap": 0.35,
+"punch": 8
+},
+{
+"id": "dark",
+"text": "The bathroom was dark. The door was closed.",
+"speed": 0.87,
+"gap": 0.35
+},
+{
+"id": "open",
+"text": "At three o'clock, [.35] the door opened.",
+"speed": 0.82,
+"hush": 0.3,
+"gap": 0.35,
+"punch": 3
+},
+{
+"id": "thing",
+"text": "Something came in. It had no face.",
+"speed": 0.83,
+"gap": 0.35,
+"punch": 3
+},
+{
+"id": "wash",
+"text": "It washed its long, grey hands.",
+"speed": 0.87,
+"gap": 0.35
+},
+{
+"id": "bag",
+"text": "Then it opened a small bag.",
+"speed": 0.87,
+"gap": 0.3
+},
+{
+"id": "wear",
+"text": "It took out a face, [.35] and put it on.",
+"speed": 0.81,
+"hush": 0.3,
+"gap": 0.35,
+"punch": 5
+},
+{
+"id": "smile",
+"text": "It smiled, and it practiced my voice.",
+"speed": 0.85,
+"gap": 0.35
+},
+{
+"id": "end",
+"text": "And I remember [.55] doing it.",
+"speed": 0.76,
+"hush": 0.35,
+"gap": 0.6,
+"punch": 3
+}
+]
+}

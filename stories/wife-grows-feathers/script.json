@@ -1,0 +1,119 @@
+{
+"title": "My Wife Is Growing Feathers",
+"slug": "wife-grows-feathers",
+"style": "ink",
+"voice": {
+"bm_lewis": 0.5,
+"am_onyx": 0.5
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "feather",
+"text": "I found a feather [.35] growing out of my wife.",
+"speed": 0.86,
+"punch": 4
+},
+{
+"id": "back",
+"text": "It was small and white, between her shoulders.",
+"speed": 0.92,
+"gap": 0.35
+},
+{
+"id": "pull",
+"text": "I pulled it. She did not scream. [.35] She sang.",
+"speed": 0.85,
+"gap": 0.3,
+"punch": 7
+},
+{
+"id": "more",
+"text": "The next day, there were hundreds.",
+"speed": 0.89,
+"gap": 0.35
+},
+{
+"id": "doctor",
+"text": "The doctor told us it was just dry skin.",
+"speed": 0.97,
+"gap": 0.38
+},
+{
+"id": "food",
+"text": "She stopped eating dinner. She ate the seeds.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "sleep",
+"text": "She stopped sleeping in our bed.",
+"speed": 0.89,
+"gap": 0.3
+},
+{
+"id": "nest",
+"text": "She slept in the attic, [.35] in something she had built.",
+"speed": 0.83,
+"hush": 0.25,
+"gap": 0.3,
+"punch": 5
+},
+{
+"id": "made",
+"text": "It was made of my shirts, my letters, and my hair.",
+"speed": 0.87,
+"gap": 0.35
+},
+{
+"id": "eggs",
+"text": "And in the middle, there were three eggs.",
+"speed": 0.85,
+"gap": 0.35
+},
+{
+"id": "warm",
+"text": "They were as big as pillows, and warm.",
+"speed": 0.87,
+"gap": 0.3
+},
+{
+"id": "knock",
+"text": "I put my ear to one of them. [.4] Something knocked.",
+"speed": 0.81,
+"hush": 0.3,
+"gap": 0.35,
+"punch": 8
+},
+{
+"id": "stairs",
+"text": "Behind me, I heard her wings.",
+"speed": 0.84,
+"gap": 0.45
+},
+{
+"id": "kiss",
+"text": "She held me, very close, and very tight.",
+"speed": 0.85,
+"hush": 0.2,
+"gap": 0.35
+},
+{
+"id": "ask",
+"text": "I asked her, what do they eat?",
+"speed": 0.87,
+"gap": 0.45
+},
+{
+"id": "end",
+"text": "She kissed my cheek, and said, [.55] you.",
+"speed": 0.76,
+"hush": 0.4,
+"gap": 0.45,
+"punch": 6
+}
+]
+}

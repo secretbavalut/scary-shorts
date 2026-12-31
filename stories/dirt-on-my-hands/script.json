@@ -1,0 +1,120 @@
+{
+"title": "Every Morning, I Wake Up With Dirt on My Hands",
+"slug": "dirt-on-my-hands",
+"style": "ink",
+"voice": {
+"am_michael": 0.55,
+"am_onyx": 0.45
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "hands",
+"text": "Every morning, I wake up [.35] with dirt on my hands.",
+"speed": 0.85,
+"punch": 5
+},
+{
+"id": "nails",
+"text": "There is dirt under my nails, and in my hair.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "hole",
+"text": "And in my garden, there is a hole.",
+"speed": 0.85,
+"gap": 0.3
+},
+{
+"id": "deeper",
+"text": "Every day, it gets a little deeper.",
+"speed": 0.85,
+"gap": 0.25
+},
+{
+"id": "wife",
+"text": "My wife says that I am sleepwalking.",
+"speed": 0.95,
+"gap": 0.38
+},
+{
+"id": "tie",
+"text": "So I tied my foot to the bed.",
+"speed": 0.91,
+"gap": 0.35
+},
+{
+"id": "rope",
+"text": "In the morning, the rope was still tied. [.35] And my hands were black.",
+"speed": 0.84,
+"gap": 0.3,
+"punch": 8
+},
+{
+"id": "shovel",
+"text": "I hid the shovel. I locked every door.",
+"speed": 0.91,
+"gap": 0.35
+},
+{
+"id": "teeth",
+"text": "That night, [.3] it dug with its teeth.",
+"speed": 0.8,
+"hush": 0.3,
+"gap": 0.3,
+"punch": 2
+},
+{
+"id": "camera",
+"text": "So I put a camera in the garden.",
+"speed": 0.92,
+"gap": 0.4
+},
+{
+"id": "watch",
+"text": "I sat down with my coffee, and I pressed play.",
+"speed": 0.9,
+"gap": 0.3
+},
+{
+"id": "never",
+"text": "At three in the morning, nobody walked out of my house.",
+"speed": 0.85,
+"hush": 0.2,
+"gap": 0.4
+},
+{
+"id": "moves",
+"text": "But the ground began to move.",
+"speed": 0.82,
+"hush": 0.3,
+"gap": 0.35
+},
+{
+"id": "climb",
+"text": "A man climbed out of the hole. [.35] He had my pajamas.",
+"speed": 0.82,
+"gap": 0.35,
+"punch": 7
+},
+{
+"id": "in",
+"text": "He walked to my house, and he went inside.",
+"speed": 0.83,
+"hush": 0.25,
+"gap": 0.35
+},
+{
+"id": "end",
+"text": "I don't dig at night. [.55] I climb out.",
+"speed": 0.76,
+"hush": 0.35,
+"gap": 0.55,
+"punch": 5
+}
+]
+}

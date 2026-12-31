@@ -1,0 +1,121 @@
+{
+"title": "The Tattoo on My Arm Moved Last Night",
+"slug": "tattoo-moved",
+"style": "ink",
+"voice": {
+"am_onyx": 0.55,
+"am_michael": 0.45
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.95,
+"shots": [
+{
+"id": "arm",
+"text": "The wolf on my arm [.35] moved last night.",
+"speed": 0.85,
+"punch": 5
+},
+{
+"id": "old",
+"text": "I got the tattoo ten years ago. It never bothered me.",
+"speed": 0.93,
+"gap": 0.35
+},
+{
+"id": "shoulder",
+"text": "But on Monday, it was on my shoulder.",
+"speed": 0.88,
+"gap": 0.3
+},
+{
+"id": "rose",
+"text": "By Tuesday, my rose was gone. [.35] Only petals were left.",
+"speed": 0.84,
+"hush": 0.25,
+"gap": 0.3,
+"punch": 6
+},
+{
+"id": "ship",
+"text": "On Wednesday, it ate the ship.",
+"speed": 0.86,
+"gap": 0.3
+},
+{
+"id": "doctor",
+"text": "My doctor said that skin changes with age.",
+"speed": 0.96,
+"gap": 0.38
+},
+{
+"id": "shop",
+"text": "So I went back to the man who made it.",
+"speed": 0.92,
+"gap": 0.35
+},
+{
+"id": "pale",
+"text": "He turned pale. [.3] He said, where is the cage?",
+"speed": 0.84,
+"gap": 0.3,
+"punch": 3
+},
+{
+"id": "cage",
+"text": "There was a cage around it, when you left here.",
+"speed": 0.84,
+"hush": 0.3,
+"gap": 0.3
+},
+{
+"id": "mirror",
+"text": "I ran home, and looked in the mirror.",
+"speed": 0.93,
+"gap": 0.4
+},
+{
+"id": "clean",
+"text": "My skin was clean. [.35] The wolf was gone.",
+"speed": 0.84,
+"hush": 0.25,
+"gap": 0.3,
+"punch": 4
+},
+{
+"id": "door",
+"text": "Then something scratched, on the inside of my bedroom door.",
+"speed": 0.84,
+"gap": 0.45
+},
+{
+"id": "wolf",
+"text": "It was enormous, and it was made of ink.",
+"speed": 0.84,
+"gap": 0.4
+},
+{
+"id": "walk",
+"text": "It walked right past me, and lay down by the fire.",
+"speed": 0.88,
+"gap": 0.35
+},
+{
+"id": "see",
+"text": "And there, on its shoulder, [.4] I saw a small tattoo.",
+"speed": 0.81,
+"hush": 0.3,
+"gap": 0.4,
+"punch": 5
+},
+{
+"id": "end",
+"text": "It was a man in a cage. [.55] It was me.",
+"speed": 0.76,
+"hush": 0.4,
+"gap": 0.5,
+"punch": 7
+}
+]
+}

@@ -1,0 +1,128 @@
+{
+"title": "The Weather Forecast Is Only About My House",
+"slug": "weather-for-my-house",
+"style": "ink",
+"voice": {
+"am_fenrir": 0.55,
+"bm_lewis": 0.45
+},
+"speed": 0.92,
+"gap": 0.2,
+"tail": 1.0,
+"pitch": 0.96,
+"shots": [
+{
+"id": "tv",
+"text": "Tonight, the weather forecast [.35] was only about my house.",
+"speed": 0.87,
+"punch": 4
+},
+{
+"id": "girl",
+"text": "She smiled, and said, light rain in the kitchen.",
+"speed": 0.92,
+"gap": 0.35
+},
+{
+"id": "rain",
+"text": "And in my kitchen, it was raining.",
+"speed": 0.89,
+"gap": 0.3
+},
+{
+"id": "cold",
+"text": "She said, cold in the hallway.",
+"speed": 0.91,
+"gap": 0.35
+},
+{
+"id": "ice",
+"text": "My cup of tea froze, in my hand.",
+"speed": 0.87,
+"hush": 0.2,
+"gap": 0.25
+},
+{
+"id": "call",
+"text": "I called the station. They have no weather girl.",
+"speed": 0.94,
+"gap": 0.38,
+"punch": 4
+},
+{
+"id": "next",
+"text": "On Thursday, she pointed at my stairs.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "steps",
+"text": "Footsteps, she said, [.35] around two o'clock.",
+"speed": 0.83,
+"hush": 0.3,
+"gap": 0.3,
+"punch": 3
+},
+{
+"id": "two",
+"text": "At two o'clock, I heard them.",
+"speed": 0.85,
+"gap": 0.35
+},
+{
+"id": "unplug",
+"text": "I unplugged the television.",
+"speed": 0.93,
+"gap": 0.4
+},
+{
+"id": "still",
+"text": "She was still there. [.35] She looked worried.",
+"speed": 0.83,
+"hush": 0.25,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "map",
+"text": "There was a small, dark cloud, on her map.",
+"speed": 0.9,
+"gap": 0.35
+},
+{
+"id": "move",
+"text": "It was in the hallway. Then, on the stairs.",
+"speed": 0.86,
+"gap": 0.3,
+"punch": 5
+},
+{
+"id": "door",
+"text": "And then, it was [.35] outside my bedroom.",
+"speed": 0.81,
+"hush": 0.35,
+"gap": 0.35,
+"punch": 4
+},
+{
+"id": "tomorrow",
+"text": "I asked her, what about tomorrow?",
+"speed": 0.89,
+"gap": 0.45
+},
+{
+"id": "cry",
+"text": "She put down her papers, and began to cry.",
+"speed": 0.85,
+"gap": 0.35
+},
+{
+"id": "end",
+"text": "She said, tomorrow, [.55] there is nobody home.",
+"speed": 0.76,
+"hush": 0.35,
+"gap": 0.5,
+"punch": 3
+}
+]
+}

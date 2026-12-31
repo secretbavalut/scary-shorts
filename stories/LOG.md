@@ -23,3 +23,14 @@
   - "Every Night, My House Grows a New Door" (new-door-every-night): doors come closer to the bed, the last one is in his chest and they knock from inside / burgundy damask, mint doors, brass / am_fenrir + am_onyx
   - "The Hair in My Barbershop Won't Stop Growing" (barbershop-hair): a man made of hair asks for a trim, then it is the barber's turn / teal and cream shop, checkered floor / am_onyx + bm_george
   - "I Caught a Fish, and It Was Ringing" (fish-was-ringing): his own voice warns him not to pull up the next one, a double takes his place, he is the one calling from inside the fish (time loop) / night sea, yellow raincoat, coral fish / bm_lewis + am_michael
+- EXTRA batch 2, made on request 2027-01-01 night, for manual upload, no slot (they do NOT count as the two stories of a day). Do not repeat:
+  - "The Tattoo on My Arm Moved Last Night" (tattoo-moved): an ink wolf eats the other tattoos and walks off the skin; on its shoulder is a tattoo of the narrator in a cage / violet, neon pink, ink blue / am_onyx + am_michael
+  - "Something in the Clouds Is Fishing" (clouds-are-fishing): hooks with bait come down over a town, the last bait is the narrator's dead wife / dusk sky, brick town, silver lines / am_michael + bm_lewis
+  - "My Cat Is Learning to Talk, and I Am Forgetting How" (cat-learns-to-talk): cat and man swap places word by word / sage green, plum, ginger / bm_lewis + am_fenrir
+  - "My Grandfather's Clock Has a Heartbeat" (clock-has-a-heartbeat): his real heart is in the clock, there is a winding key in his back / emerald, walnut, brass / bm_lewis + am_onyx
+  - "Every Morning, I Wake Up With Dirt on My Hands" (dirt-on-my-hands): he does not dig at night, he climbs out / terracotta, pink pyjamas, green night camera / am_michael + am_onyx
+  - "The Weather Forecast Is Only About My House" (weather-for-my-house): the weather girl warns him, the dark cloud reaches the bedroom / retro TV blue, cyan, red robe / am_fenrir + bm_lewis
+  - "My Wife Is Growing Feathers" (wife-grows-feathers): a nest in the attic, three eggs, he is the food / peach, turquoise, blue feathers / bm_lewis + am_onyx
+  - "My Old Piano Is Growing Teeth" (piano-has-teeth): the piano takes his teeth, then his voice / am_onyx + am_michael
+  - "My Bathroom Mirror Is Ten Seconds Late" (mirror-is-late): the delayed mirror shows a faceless thing putting on his face, and he remembers doing it / am_michael + bm_lewis
+  - "The Vending Machine at Work Sells Pieces of Us" (vending-machine): colleagues are sold piece by piece, the ceiling opens like a wrapper / am_fenrir + am_onyx
