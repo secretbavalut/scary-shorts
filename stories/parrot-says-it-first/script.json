@@ -2,7 +2,7 @@
 "shots":[
 {"id": "say", "text": "My parrot says everything [.35] before I do.", "speed": 0.859, "punch": 4},
 {"id": "morning", "text": "On Monday, it said good morning. Then I said good morning.", "speed": 0.926, "gap": 0.35, "punch": 6},
-{"id": "joke", "text": "On Tuesday, it told my favorite joke, and laughed [.3] in my voice.", "speed": 0.898, "gap": 0.3, "punch": 9},
+{"id": "joke", "text": "On Tuesday, it told my favorite joke, and it had [.3] my laugh.", "speed": 0.898, "gap": 0.3, "punch": 10},
 {"id": "shop", "text": "The man at the pet shop said parrots only copy people.", "speed": 0.955, "gap": 0.35},
 {"id": "copy", "text": "But a copy [.35] comes second.", "speed": 0.821, "hush": 0.3, "gap": 0.3},
 {"id": "quiet", "text": "So I stopped talking, for a whole day.", "speed": 0.907, "gap": 0.4},
