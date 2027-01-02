@@ -1,7 +1,7 @@
 # Daily scary Shorts: how to make and publish them
 
-Output: two original horror Shorts a day, in ENGLISH, on YouTube AND TikTok (@razyvideo), through Metricool brand `9217917` (Europe/Rome).
-Slots: 10:00 and 16:00 Rome time. The owner approved automatic public posting. The owner speaks Italian: write any message to them in Italian.
+Output: three original horror Shorts a day (since 2027-01-02), in ENGLISH, for YouTube AND TikTok (@razyvideo).
+Suggested times: 10:00, 16:00 and 20:00 Rome time. The OWNER UPLOADS BY HAND: never publish or schedule, on Metricool or elsewhere. Skip steps 2, 6, 7 and the Post block below (kept only for title and description rules); send the mp4 files instead. The owner speaks Italian: write any message to them in Italian.
 
 ## Steps
 1. `bash kit/setup.sh` (fonts, voice, speech check; about a minute).
